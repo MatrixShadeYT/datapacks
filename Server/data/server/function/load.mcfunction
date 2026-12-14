@@ -1,0 +1,10 @@
+scoreboard objectives add Deaths deathCount
+gamerule showTensuraGuildPrefix false
+gamerule playersSleepingPercentage 1
+gamerule protectUltimateOnReset true
+gamerule commandBlockOutput false
+gamerule logAdminCommands false
+gamerule colossusRespawn true
+gamerule keepInventory true
+gamerule uniqueSECost false
+gamerule trulyUnique true
